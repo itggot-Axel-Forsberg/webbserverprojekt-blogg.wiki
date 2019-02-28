@@ -1,4 +1,11 @@
 # Utvecklingsdagbok Bloggprojekt
+## 2019-02-28
+### Vad har du gjort idag?
+Jag började att lägga in sessions på min bloggsida.
+### Vilka problem hade du?
+
+### Vad ska du göra nästa gång?
+
 ## 2019-02-24
 ### Vad har du gjort idag?
 Fixade klar register och login funktion och började göra själva bloggsidan.
