@@ -1,10 +1,19 @@
 # Utvecklingsdagbok Bloggprojekt
+## 2019-03-07
+### Vad har du gjort idag?
+Jag har börjat fixa med sessions och gjorde bland annat så att man kunde logga in på ens bloggsida med sessions.
+### Vilka problem hade du?
+Jag hade problem eftersom jag inte hade koll på sessions själv och visste därför inte hur jag skulle gå till väga.
+### Vad ska du göra nästa gång?
+Jag ska göra så att man kan se ens blogginlägg på sin sida och så att man kan skapa nya och kanske ta bort ens inlägg på sidan.
+
 ## 2019-02-28
 ### Vad har du gjort idag?
 Jag började att lägga in sessions på min bloggsida.
 ### Vilka problem hade du?
-
+Jag vet inte hur sessions fungerar riktigt.
 ### Vad ska du göra nästa gång?
+Fortsätta arbeta med sessions och fixa så man kan avisa bloggar.
 
 ## 2019-02-24
 ### Vad har du gjort idag?
