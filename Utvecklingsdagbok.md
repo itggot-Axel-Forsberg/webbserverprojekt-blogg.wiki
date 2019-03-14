@@ -1,4 +1,13 @@
 # Utvecklingsdagbok Bloggprojekt
+
+## 2019-03-14
+### Vad har du gjort idag?
+Blev klar med min create för bloggar och så att bloggarrna visas.  Började skriva på edit och delete funktionen.
+### Vilka problem hade du?
+Jag hade dålig koll på syntaxen för exempelvis bibliotek och lokala variabler i slim filer.
+### Vad ska du göra nästa gång?
+Nästa gång ska jag försöka bli klar med delete och edit funktionerna.
+
 ## 2019-03-07
 ### Vad har du gjort idag?
 Jag har börjat fixa med sessions och gjorde bland annat så att man kunde logga in på ens bloggsida med sessions.
